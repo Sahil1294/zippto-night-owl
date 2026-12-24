@@ -33,7 +33,14 @@ exp["p_value"] = exp.p_value.map(lambda v: "<0.001" if v < 0.001 else round(v, 3
 weekly = pd.read_csv(D / "experiment_weekly.csv")[["launch_week", "lift_pct", "lift_low", "lift_high"]].round(1)
 answers = (R / "ANSWERS.md").read_text().replace("# Answer table\n", "").replace("\n## ", "\n### ")
 
+memo = (R / "CFO_MEMO.md").read_text()
+memo = memo.replace("\n## ", "\n### ").replace("# Memo to the CFO: Zippto night delivery", "## M6. CFO memo: Zippto night delivery")
+
 report = f"""# Zippto Night Owl: analysis report
+
+{memo}
+
+<div style="page-break-after: always"></div>
 
 ## M1. Data quality
 {table(log)}
@@ -79,7 +86,7 @@ The lift falls by about 4 points a week (p = 0.002) and is zero in week 8.
 **Could this be wrong?** The 8-week average overstates the lasting effect. Eight weeks cannot show whether the zero lift holds. Customers in both groups share riders and stores, which could affect each other. Several metrics were tested, so borderline p-values (total margin, p = 0.02) deserve less weight than the night margin result.
 
 ## M5. Dashboard
-See `app.py`; the live link is in the repository README.
+Live dashboard: <https://zippto-night-owl-6z6oummrftpgdzrftexy6f.streamlit.app> (code in `app.py`).
 
 ## M7. AI judgment
 {(R / 'AI_JUDGMENT.md').read_text().replace('# AI judgment', '')}
