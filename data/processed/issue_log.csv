@@ -1,0 +1,7 @@
+issue,rows_affected,fix,rows_before,rows_after
+Duplicate order rows (same order_id),3702,Keep one row per order_id,340249,336547
+"Test orders (is_test, customer C_TEST_QA, GMV 1)",900,Removed,336547,335647
+Refunds stored as negative rows,10005,"Moved to a refunds table, joined to the original order",335647,325642
+Cancelled orders,8661,Excluded,325642,316981
+UTC timestamps mixed with IST (legacy_pos),102224,Added 5h30m before any date or hour logic,340249,340249
+Non-standard city spellings,102359,City taken from the store master (13 spellings to 4),340249,340249

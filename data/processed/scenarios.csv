@@ -1,0 +1,16 @@
+scenario,city,orders,cm_total,cm_per_order,cm_per_week_inr
+actual_8_weeks,Bengaluru,10070.0,-17815.72,-1.77,-2226.97
+actual_8_weeks,Gurugram,5239.0,-265379.95,-50.65,-33172.49
+actual_8_weeks,Hyderabad,5061.0,-263896.17,-52.14,-32987.02
+actual_8_weeks,Mumbai,8973.0,-84421.58,-9.41,-10552.7
+actual_8_weeks,All,29343.0,-631513.43,-21.52,-78939.18
+all_users_pay_fee_8_weeks,Bengaluru,9506.36,72584.94,7.64,9073.12
+all_users_pay_fee_8_weeks,Gurugram,4792.36,-222489.8,-46.43,-27811.23
+all_users_pay_fee_8_weeks,Hyderabad,4834.56,-209280.25,-43.29,-26160.03
+all_users_pay_fee_8_weeks,Mumbai,8172.14,-9080.41,-1.11,-1135.05
+all_users_pay_fee_8_weeks,All,27305.43,-368265.53,-13.49,-46033.19
+all_users_pay_fee_last_4_weeks,Bengaluru,4770.26,31295.81,6.56,7823.95
+all_users_pay_fee_last_4_weeks,Gurugram,2399.2,-110361.51,-46.0,-27590.38
+all_users_pay_fee_last_4_weeks,Hyderabad,2441.39,-101111.01,-41.42,-25277.75
+all_users_pay_fee_last_4_weeks,Mumbai,4153.38,7365.98,1.77,1841.5
+all_users_pay_fee_last_4_weeks,All,13764.23,-172810.74,-12.56,-43202.68

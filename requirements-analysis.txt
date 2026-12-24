@@ -1,0 +1,5 @@
+duckdb
+scipy
+numpy
+markdown
+weasyprint
