@@ -7,6 +7,7 @@
 - All 12 answers were recomputed in pandas from the raw files (`src/verify.py`) and matched. This tests the code, not the definitions: both versions were written by the same assistant.
 - Row counts reconcile from 340,249 raw rows to 316,981 delivered orders.
 - Dashboard night and day figures were compared with the SQL answers.
+- I opened the live dashboard in a private window, filtered to Mumbai and the night band, and saw 8,973 orders and a margin of -9.41 rupees per order, matching the answer to question 7.
 
 **Where AI was wrong.**
 
